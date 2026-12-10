@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-08T03:19:37.900138+00:00",
+  "generated_at": "2026-12-10T04:52:06.953918+00:00",
   "research": {
     "reddit_questions": [],
     "reddit_top_posts": [],
     "youtube_questions": [
       {
-        "video_id": "wZusAPXNtlo",
-        "video_title": "I Was Software Engineer. Do This Before AI Takes Your Job",
-        "text": "AI taking over doctor jobs....?",
-        "likes": 1,
-        "is_question": true,
-        "url": "https://youtube.com/watch?v=wZusAPXNtlo"
-      },
-      {
         "video_id": "eGGB-LV_ssQ",
         "video_title": "My Student Copied 1 Boring Rental 31 Times",
         "text": "How much does he make monthly from each home?",
         "likes": 0,
         "is_question": true,
         "url": "https://youtube.com/watch?v=eGGB-LV_ssQ"
+      },
+      {
+        "video_id": "cl2nU2HSXa4",
+        "video_title": "I Tested Dave Ramsey's Cash-Only Rental Rule",
+        "text": "How do I join your Skool?",
+        "likes": 0,
+        "is_question": true,
+        "url": "https://youtube.com/watch?v=cl2nU2HSXa4"
       }
     ],
     "youtube_comments": [
       {
-        "video_id": "wZusAPXNtlo",
-        "video_title": "I Was Software Engineer. Do This Before AI Takes Your Job",
-        "text": "AI taking over doctor jobs....?",
-        "likes": 1,
-        "is_question": true,
-        "url": "https://youtube.com/watch?v=wZusAPXNtlo"
-      },
-      {
         "video_id": "eGGB-LV_ssQ",
         "video_title": "My Student Copied 1 Boring Rental 31 Times",
         "text": "How much does he make monthly from each home?",
         "likes": 0,
         "is_question": true,
         "url": "https://youtube.com/watch?v=eGGB-LV_ssQ"
+      },
+      {
+        "video_id": "cl2nU2HSXa4",
+        "video_title": "I Tested Dave Ramsey's Cash-Only Rental Rule",
+        "text": "How do I join your Skool?",
+        "likes": 0,
+        "is_question": true,
+        "url": "https://youtube.com/watch?v=cl2nU2HSXa4"
       },
       {
         "video_id": "Ohg90x2pkok",
@@ -58,10 +58,24 @@
     "news_items": [
       {
         "source": "Google News: Section 8 vouchers",
+        "title": "HANO Names New Voucher Program Chief - Biz New Orleans",
+        "description": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1rdzNTajYwRGtxVXlmVWcxeENLRGdKRlFZRC05R3RQWF9xVHdyQVhXTFlCU3BBdklKd2x6andtSzctZ1c5T0RxYURXY0VNNFNJQ1ozdHZVZkNJTzJrZmdNeEFxUEZrVVNfdm1tRTcyb0I?oc=5\" target=\"_blank\">HANO Names New Voucher Program Chief</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Biz New Orleans</font>",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rdzNTajYwRGtxVXlmVWcxeENLRGdKRlFZRC05R3RQWF9xVHdyQVhXTFlCU3BBdklKd2x6andtSzctZ1c5T0RxYURXY0VNNFNJQ1ozdHZVZkNJTzJrZmdNeEFxUEZrVVNfdm1tRTcyb0I?oc=5",
+        "date": "Wed, 09 Dec 2026 15:10:33 GMT"
+      },
+      {
+        "source": "Google News: Section 8 vouchers",
         "title": "Examining the Housing Choice Voucher Renewal Funding Formula - HUD User (.gov)",
         "description": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNT3Ixakg2RGRWVDdZOU95R05qREYyY2U0Z3RGZ3kwMHBmR2lOeHZHRnhvdDlKOWZPN0xBV05OaUxZUVpxakZrcnp5OTQyRXFXb2NfSlRObk1TaFZ1Q0lzTy0tZ3VIMEdEUks1emI1RExfUkFoUHhXelA5a3BsWl8zaXpiTQ?oc=5\" target=\"_blank\">Examining the Housing Choice Voucher Renewal Funding Formula</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">HUD User (.gov)</font>",
         "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNT3Ixakg2RGRWVDdZOU95R05qREYyY2U0Z3RGZ3kwMHBmR2lOeHZHRnhvdDlKOWZPN0xBV05OaUxZUVpxakZrcnp5OTQyRXFXb2NfSlRObk1TaFZ1Q0lzTy0tZ3VIMEdEUks1emI1RExfUkFoUHhXelA5a3BsWl8zaXpiTQ?oc=5",
         "date": "Thu, 03 Dec 2026 17:08:26 GMT"
+      },
+      {
+        "source": "Google News: Section 8 vouchers",
+        "title": "New York’s highest court upholds key protection for low-income renters with Section 8 - Gothamist",
+        "description": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQU19jZlYtOXdxTkNndXVLYlN3UzBXb0FrODgwUUw4cmU3Q3RlRl9yRHR3NWNTYnVfaEhBWUZZd1BubVBFRE1wNzkzMmVpa2hXZHg2R1FUdlFlQjBaLU9zTHk3MUk1UVFfSzd2VzZrVnU0UjdyTG55V3g0Y2NDZ2t6YzJnYU1nNy1BVnUwV2dLank0LVZQUzJnOVA1X3gtemFqcEFFMkthckhsLWVacXZpMQ?oc=5\" target=\"_blank\">New York’s highest court upholds key protection for low-income renters with Section 8</a>",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU19jZlYtOXdxTkNndXVLYlN3UzBXb0FrODgwUUw4cmU3Q3RlRl9yRHR3NWNTYnVfaEhBWUZZd1BubVBFRE1wNzkzMmVpa2hXZHg2R1FUdlFlQjBaLU9zTHk3MUk1UVFfSzd2VzZrVnU0UjdyTG55V3g0Y2NDZ2t6YzJnYU1nNy1BVnUwV2dLank0LVZQUzJnOVA1X3gtemFqcEFFMkthckhsLWVacXZpMQ?oc=5",
+        "date": "Mon, 30 Nov 2026 08:00:00 GMT"
       },
       {
         "source": "Google News: Section 8 vouchers",
@@ -79,13 +93,6 @@
       },
       {
         "source": "Google News: Section 8 vouchers",
-        "title": "New HUD rule could worsen New Jersey housing pressures - The Jersey Vindicator",
-        "description": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNbXZQVlVTd3AtdVVuMUdwR1dOeTlfeGlXZm9kcDlHcWhJbmw2NjRVWUR1dFBDVzNqblhrcE95UjV3X2g3Z2QwNW52TmFfN0s5aFVmaDVTb3l1aHUtVUdzTG81cGlNY3A3UUY2bnJVVXVHZTNNX1BvZ0JKTlU4dzVtVGFJT3BkT3pFejN4LU82anRTZ2hjLTRDU3ZLQQ?oc=5\" target=\"_blank\">New HUD rule could worsen New Jersey housing pressures</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Jersey Vindicator</fo",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbXZQVlVTd3AtdVVuMUdwR1dOeTlfeGlXZm9kcDlHcWhJbmw2NjRVWUR1dFBDVzNqblhrcE95UjV3X2g3Z2QwNW52TmFfN0s5aFVmaDVTb3l1aHUtVUdzTG81cGlNY3A3UUY2bnJVVXVHZTNNX1BvZ0JKTlU4dzVtVGFJT3BkT3pFejN4LU82anRTZ2hjLTRDU3ZLQQ?oc=5",
-        "date": "Tue, 17 Nov 2026 08:00:00 GMT"
-      },
-      {
-        "source": "Google News: Section 8 vouchers",
         "title": "Protection for Section 8 Renters Is Upheld by New York’s Highest Court - The New York Times",
         "description": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPMV9VRXUxb1BRazNFOUZzYzlnLWoyeGZiSjRYZWlrNTJvclVndXNIZjJmc3pzWlYyVHNROVBqNWVRMzdIRE5pZTJfd0RkdUlub253RVcwa181QkNsN3NFNGFSbmdiaHRTaFBmQmd6cWpDMEJrdXAwNldoR3dpbENwSlJUZVJlc1RfVTE2NjY0dDAwbHVNalV0enVBOXZYV2M?oc=5\" target=\"_blank\">Protection for Section 8 Renters Is Upheld by New York’s Highest Court</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The ",
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMV9VRXUxb1BRazNFOUZzYzlnLWoyeGZiSjRYZWlrNTJvclVndXNIZjJmc3pzWlYyVHNROVBqNWVRMzdIRE5pZTJfd0RkdUlub253RVcwa181QkNsN3NFNGFSbmdiaHRTaFBmQmd6cWpDMEJrdXAwNldoR3dpbENwSlJUZVJlc1RfVTE2NjY0dDAwbHVNalV0enVBOXZYV2M?oc=5",
@@ -93,10 +100,10 @@
       },
       {
         "source": "Google News: Section 8 vouchers",
-        "title": "State, county and city sue to block new Section 8 housing rule - Seattle's Child",
-        "description": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNYU5najIyS2xNZ2owMnh4Y3BnREZRQUhCMDlvaUtCXzg3Si1CWFp3SHlaN180eVpucWpTMzVBRnBGYjFfWlFsb1N2cjdMMWlEY2VSQVk1QnB5NmdmbE9qQnh1YjY1MFVjamhWSnpjeDBPNnZUaGw1ZG55SW5ZQ3dKcmZHOVBqbERxV09tbk5mV3VPQ24zcUtz?oc=5\" target=\"_blank\">State, county and city sue to block new Section 8 housing rule</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Seattle's Child</font>",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYU5najIyS2xNZ2owMnh4Y3BnREZRQUhCMDlvaUtCXzg3Si1CWFp3SHlaN180eVpucWpTMzVBRnBGYjFfWlFsb1N2cjdMMWlEY2VSQVk1QnB5NmdmbE9qQnh1YjY1MFVjamhWSnpjeDBPNnZUaGw1ZG55SW5ZQ3dKcmZHOVBqbERxV09tbk5mV3VPQ24zcUtz?oc=5",
-        "date": "Mon, 23 Nov 2026 08:00:00 GMT"
+        "title": "New HUD rule could worsen New Jersey housing pressures - The Jersey Vindicator",
+        "description": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNbXZQVlVTd3AtdVVuMUdwR1dOeTlfeGlXZm9kcDlHcWhJbmw2NjRVWUR1dFBDVzNqblhrcE95UjV3X2g3Z2QwNW52TmFfN0s5aFVmaDVTb3l1aHUtVUdzTG81cGlNY3A3UUY2bnJVVXVHZTNNX1BvZ0JKTlU4dzVtVGFJT3BkT3pFejN4LU82anRTZ2hjLTRDU3ZLQQ?oc=5\" target=\"_blank\">New HUD rule could worsen New Jersey housing pressures</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Jersey Vindicator</fo",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbXZQVlVTd3AtdVVuMUdwR1dOeTlfeGlXZm9kcDlHcWhJbmw2NjRVWUR1dFBDVzNqblhrcE95UjV3X2g3Z2QwNW52TmFfN0s5aFVmaDVTb3l1aHUtVUdzTG81cGlNY3A3UUY2bnJVVXVHZTNNX1BvZ0JKTlU4dzVtVGFJT3BkT3pFejN4LU82anRTZ2hjLTRDU3ZLQQ?oc=5",
+        "date": "Tue, 17 Nov 2026 08:00:00 GMT"
       },
       {
         "source": "Google News: Section 8 vouchers",
@@ -104,13 +111,6 @@
         "description": "<a href=\"https://news.google.com/rss/articles/CBMihAJBVV95cUxPREdMYldaaHI5QmtEQ3dsYjFJT0pNVVExQVNqRzUyVTAtNkhDaTc5UnZ1NldyMGFrZXFmUUtfb2hvQWFQLWVqRnFJd0JYdHZMaDJrVnBBblRqM3VjX196MmFzZ0FVSlVZRU1jOWtvXzN1aHJLd0FTU0ZyWk5MY3BEYlFKb0JwOFdXaGhwNWtpZkkxR0ZzYk8yNUZxRy0wWjhYdmVFc09SRUtvNE9sVWJGdjBvSk9saVNoS2JJbFEwSm9JUTBWLVc3dGpIay1iWHhmcjlMT1BVOURMMGJNWXlXazV6U0d6RXlDZy05dldFWDBjZ2UxZTZ0WW05d0dxa25ORm03eg",
         "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPREdMYldaaHI5QmtEQ3dsYjFJT0pNVVExQVNqRzUyVTAtNkhDaTc5UnZ1NldyMGFrZXFmUUtfb2hvQWFQLWVqRnFJd0JYdHZMaDJrVnBBblRqM3VjX196MmFzZ0FVSlVZRU1jOWtvXzN1aHJLd0FTU0ZyWk5MY3BEYlFKb0JwOFdXaGhwNWtpZkkxR0ZzYk8yNUZxRy0wWjhYdmVFc09SRUtvNE9sVWJGdjBvSk9saVNoS2JJbFEwSm9JUTBWLVc3dGpIay1iWHhmcjlMT1BVOURMMGJNWXlXazV6U0d6RXlDZy05dldFWDBjZ2UxZTZ0WW05d0dxa25ORm03eg?oc=5",
         "date": "Thu, 12 Nov 2026 08:00:00 GMT"
-      },
-      {
-        "source": "Google News: Section 8 vouchers",
-        "title": "Buffalo housing voucher program to accept applications for first time since 2022 - Buffalo News",
-        "description": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPRWtvNTVZTWhWTm5Ld0dIM2hkTkxHR3ZTVUNwbE16QkNSTjBLcTJKblNVWjdlbzFhUUk5M0FpanIybGt2RWlvc3EyWjVySTBqZHpCejZPbHFZb2ZYWmE0MmNXUEl5YWlRajcxcnhVWmpjSFNUdXlvNXMzSE93SWpRT2xRaEZzZWV0MDF2S0dxdnQyeW96SFFrZmRwVVo3a2JUd3BaMXk1VQ?oc=5\" target=\"_blank\">Buffalo housing voucher program to accept applications for first time since 2022</a>&nbsp;&nbsp;<font",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRWtvNTVZTWhWTm5Ld0dIM2hkTkxHR3ZTVUNwbE16QkNSTjBLcTJKblNVWjdlbzFhUUk5M0FpanIybGt2RWlvc3EyWjVySTBqZHpCejZPbHFZb2ZYWmE0MmNXUEl5YWlRajcxcnhVWmpjSFNUdXlvNXMzSE93SWpRT2xRaEZzZWV0MDF2S0dxdnQyeW96SFFrZmRwVVo3a2JUd3BaMXk1VQ?oc=5",
-        "date": "Sat, 14 Nov 2026 08:00:00 GMT"
       },
       {
         "source": "Google News: Section 8 vouchers",
@@ -157,10 +157,20 @@
         "title": "My Student Copied 1 Boring Rental 31 Times",
         "description": "Join my Free LIVE Masterclass this Sunday - https://app.callix.io/l/hR4fUXd\n\nWork with me 1:1 - https://investingsection8.com/\n\nDealFinder AI - https://www.dealfinderai.org/\n\nResources I 1000% Recommend (affiliate links):\nDealcheck.io (BESTDEAL for 20% off!): https://dealcheck.io?fp_ref=joseph81\n\nTenantCloud: https://app.tenantcloud.com/signup?affiliate=enhb4qunkzyyp3jp\n\nBusiness Bank Account: htt",
         "published_at": "2026-11-07T16:49:00Z",
-        "view_count": 917,
+        "view_count": 919,
         "like_count": 18,
         "comment_count": 1,
         "url": "https://youtube.com/watch?v=eGGB-LV_ssQ"
+      },
+      {
+        "video_id": "cl2nU2HSXa4",
+        "title": "I Tested Dave Ramsey's Cash-Only Rental Rule",
+        "description": "Join my Free LIVE Masterclass this  - \nhttps://app.callix.io/l/PZm2DZm\n\nWork with me 1:1 - https://app.callix.io/l/F4jFK7V\n\nDealFinder AI - https://www.dealfinderai.org/\nSkool - https://www.skool.com/investingsection8/\nResources I 1000% Recommend (affiliate links):\nDealcheck.io (BESTDEAL for 20% off!): https://dealcheck.io?fp_ref=joseph81\n\nTenantCloud: https://app.tenantcloud.com/signup?affiliate=",
+        "published_at": "2026-12-08T02:16:59Z",
+        "view_count": 897,
+        "like_count": 8,
+        "comment_count": 2,
+        "url": "https://youtube.com/watch?v=cl2nU2HSXa4"
       },
       {
         "video_id": "Ohg90x2pkok",
@@ -187,7 +197,7 @@
         "title": "I Was Software Engineer. Do This Before AI Takes Your Job",
         "description": "Join my Free LIVE Masterclass this  - \nhttps://app.callix.io/l/O7HyU5P\n\nWork with me 1:1 - https://app.callix.io/l/5y4biM3\n\nDealFinder AI - https://www.dealfinderai.org/\n\nResources I 1000% Recommend (affiliate links):\nDealcheck.io (BESTDEAL for 20% off!): https://dealcheck.io?fp_ref=joseph81\n\nTenantCloud: https://app.tenantcloud.com/signup?affiliate=enhb4qunkzyyp3jp\n\nBusiness Bank Account: https:/",
         "published_at": "2026-12-03T00:42:33Z",
-        "view_count": 482,
+        "view_count": 492,
         "like_count": 6,
         "comment_count": 1,
         "url": "https://youtube.com/watch?v=wZusAPXNtlo"
@@ -197,7 +207,7 @@
         "title": "How Many Rentals It Takes to Replace Your Salary",
         "description": "Join my Free LIVE Masterclass this Sunday - https://app.callix.io/l/RbhfoWf\n\nWork with me 1:1 - https://investingsection8.com/\n\nDealFinder AI - https://www.dealfinderai.org/\n\nResources I 1000% Recommend (affiliate links):\nDealcheck.io (BESTDEAL for 20% off!): https://dealcheck.io?fp_ref=joseph81\nTenantCloud: https://app.tenantcloud.com/signup?affiliate=enhb4qunkzyyp3jp\nBusiness Bank Account: https",
         "published_at": "2026-11-15T23:49:41Z",
-        "view_count": 482,
+        "view_count": 483,
         "like_count": 14,
         "comment_count": 2,
         "url": "https://youtube.com/watch?v=0PxC2Pq8_Vg"
@@ -211,16 +221,6 @@
         "like_count": 11,
         "comment_count": 0,
         "url": "https://youtube.com/watch?v=EcgwMDjwvTE"
-      },
-      {
-        "video_id": "Cuv3g02wloc",
-        "title": "Section 8 Is Changing. Only 3 Things Matter",
-        "description": "Work With Me 1 on 1: https://app.callix.io/l/7jjhUKQ\n\nJoin my Free LIVE Masterclass this Sunday - https://app.callix.io/l/bL319wP\n\nFree 7 Day Trial to DealFinder AI: https://app.callix.io/l/dqF31fe\n\nReach out to me here:👥 TikTok: https://www.tiktok.com/@josephkhaterire\n📷 Instagram: https://www.instagram.com/joseph_section8/\n👍 Facebook: https://www.facebook.com/p/Joseph-Khateri-Realtor-100086876191",
-        "published_at": "2026-11-02T20:30:14Z",
-        "view_count": 412,
-        "like_count": 8,
-        "comment_count": 4,
-        "url": "https://youtube.com/watch?v=Cuv3g02wloc"
       }
     ],
     "student_wins": [
@@ -270,6 +270,6 @@
     "reddit_questions": 0,
     "yt_comments": 4,
     "yt_questions": 2,
-    "news_items": 147
+    "news_items": 144
   }
 }
